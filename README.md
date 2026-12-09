@@ -17,12 +17,14 @@ E-commerce de moda desenvolvido como resposta a um teste técnico Full Stack (La
 ## Telas
 
 <p>
-  <img src="docs/assets/tela-vitrine-computador.jpg" width="520" alt="Vitrine no computador: cabeçalho com Camisetas, Moletons, Acessórios e a Sacola com 3 itens, e a grade com os primeiros produtos e preços">
-  <img src="docs/assets/tela-vitrine-celular.jpg" width="200" alt="Vitrine no celular: menu recolhido, Sacola com 3 itens e os produtos em 2 colunas">
-  <img src="docs/assets/tela-sacola-celular.png" width="200" alt="Sacola no celular: Camiseta Paulo Freire e Moletom Canguru La Luna, com os botões de quantidade e o total de R$ 534,97">
+  <img src="docs/assets/tela-vitrine-computador.jpg" width="520" alt="Vitrine no computador: cabeçalho com a Sacola com 3 itens e o menu, e a grade de 3 colunas com os primeiros produtos e preços">
+</p>
+<p>
+  <img src="docs/assets/tela-vitrine-celular.jpg" width="240" alt="Vitrine no celular: menu recolhido, Sacola com 3 itens e os produtos em 2 colunas">
+  <img src="docs/assets/tela-sacola-celular.png" width="240" alt="Sacola no celular: Camiseta Paulo Freire e Moletom Canguru La Luna, com os botões de quantidade e o total de R$ 534,97">
 </p>
 
-*Capturas de 09/12/2026 do site no ar (https://douglasabnovato.alwaysdata.net), que ainda roda a versão de 06/11/2026. Primeira imagem: a vitrine no computador (1280 px). Segunda: a vitrine no celular (375 px). Terceira: a sacola da finalização do pedido, no celular. Os itens da sacola são fixos, como pede o Ex. 12 do teste, e nenhum pedido foi enviado.*
+*Capturas de 09/12/2026 do site no ar (https://douglasabnovato.alwaysdata.net), que ainda roda a versão de 06/11/2026. Primeira imagem: a vitrine no computador (768 px de largura, para o texto ficar legível no README). Segunda: a vitrine no celular (375 px). Terceira: a sacola da finalização do pedido, no celular. Os itens da sacola são fixos, como pede o Ex. 12 do teste, e nenhum pedido foi enviado.*
 
 ---
 
