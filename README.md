@@ -407,7 +407,7 @@ Todas as decisões, com contexto, alternativas e motivo, estão em [`docs/DECISO
 
 ## Estado e próximos passos (ciclo de 16/11/2026)
 
-Nível: Vitrine (N2). **9 de 12** critérios do MVP atendidos; **finalizado: sim**. Os três "Parcial" (medição, desempenho no ar e publicação pelo CI) dependem do responsável e têm issue. O único alerta do Dependabot (`minimatch`, moderada, só de lint e testes) está aceito na D24 de [`docs/DECISOES.md`](docs/DECISOES.md#d24--aceitar-os-alertas-de-desenvolvimento-do-dependabot), porque não chega ao site. A `main` está protegida (ruleset `principal-protegida`, com os jobs `backend`, `frontend` e `fluxo` obrigatórios).
+Nível: Vitrine (N2). **8 de 12** critérios do MVP atendidos; **finalizado: não**. Em 21/12/2026, o critério 9 voltou a Parcial: 22 alertas abertos do Dependabot sem decisão (16 de produção e 6 de desenvolvimento). Os outros três "Parcial" (medição, desempenho no ar e publicação pelo CI) dependem do responsável e têm issue. O alerta nº 14 (`minimatch`, moderada, só de lint e testes) está aceito na D24 de [`docs/DECISOES.md`](docs/DECISOES.md#d24--aceitar-os-alertas-de-desenvolvimento-do-dependabot), porque não chega ao site. A `main` está protegida (ruleset `principal-protegida`, com os jobs `backend`, `frontend` e `fluxo` obrigatórios).
 
 **O que foi feito em 16/11/2026** (PR #42, para a sprint; entra na `main` pelo PR #41)
 - axe com os dados reais do seed, contra o Laravel, no job `fluxo`: vitrine, Teste Técnico, checkout, login e administração. Ele achou blocos de código e tabelas do Teste Técnico que rolavam sem foco pelo teclado; agora são focáveis.
@@ -444,7 +444,7 @@ Nível: Vitrine (N2). **9 de 12** critérios do MVP atendidos; **finalizado: sim
 - [#17](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/17) Validar com uma pessoa de fora (validação de produto).
 - Próximos passos (rótulo `proximo-passo`, 18/11/2026): [#24](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/24) medir o LCP e o CLS no site depois da publicação; [#30](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/30) imagens em dois tamanhos (`srcset`); [#37](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/37) fontes servidas pelo próprio site.
 - Na sprint, esperando a `main` (PR #51): [#33](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/33) preload da imagem também pelo Laravel; [#46](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/46) tabelas do Teste Técnico com rolagem num invólucro; testes de [#45](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/45) (o percurso com leitor de tela segue lá); front de [#47](https://github.com/douglasabnovato/e-commerce-t-shirt/issues/47) (o backend segue lá).
-- O único alerta aberto do Dependabot (#14, `minimatch`, só de desenvolvimento) está aceito na D24. O filtro por faixa de preço (#20) ficou fora do MVP.
+- O alerta nº 14 do Dependabot (`minimatch`, só de desenvolvimento) está aceito na D24; os outros 22 abertos em 21/12/2026 esperam decisão. O filtro por faixa de preço (#20) ficou fora do MVP.
 
 **Onde está a documentação**
 - Estado e critérios: [`docs/MVP.md`](docs/MVP.md).
