@@ -407,7 +407,7 @@ Todas as decisões, com contexto, alternativas e motivo, estão em [`docs/DECISO
 
 ## Estado e próximos passos (ciclo de 16/11/2026)
 
-Nível: Vitrine (N2). **9 de 12** critérios do MVP atendidos; **finalizado: sim**. Os três "Parcial" (medição, desempenho no ar e publicação pelo CI) dependem do responsável e têm issue. O único alerta do Dependabot (`minimatch`, moderada, só de lint e testes) está aceito na D24 de [`docs/DECISOES.md`](docs/DECISOES.md#d24--aceitar-os-alertas-de-desenvolvimento-do-dependabot), porque não chega ao site. A `main` está protegida (ruleset `principal-protegida`, com os jobs `backend`, `frontend` e `fluxo` obrigatórios).
+Nível: Vitrine (N2). **8 de 12** critérios do MVP atendidos em 31/12/2026; **finalizado: não**. O critério 9 voltou a "Parcial" em 01/12/2026, por alertas do Dependabot sem decisão. Os outros três "Parcial" (medição, desempenho no ar e publicação pelo CI) dependem do responsável e têm issue. O alerta de novembro (`minimatch`, moderada, só de lint e testes) está aceito na D24 de [`docs/DECISOES.md`](docs/DECISOES.md#d24--aceitar-os-alertas-de-desenvolvimento-do-dependabot), porque não chega ao site. A `main` está protegida (ruleset `principal-protegida`, com os jobs `backend`, `frontend` e `fluxo` obrigatórios).
 
 **O que foi feito em 16/11/2026** (PR #42, para a sprint; entra na `main` pelo PR #41)
 - axe com os dados reais do seed, contra o Laravel, no job `fluxo`: vitrine, Teste Técnico, checkout, login e administração. Ele achou blocos de código e tabelas do Teste Técnico que rolavam sem foco pelo teclado; agora são focáveis.
